@@ -22,6 +22,6 @@ Here are some ideas to get you started:
 - **Core:** TypeScript, React, GraphQL, Apollo, Tailwind, SCSS
 - **Craft:** Clean code architecture, refactoring, UI polish & View Transitions
 - **Clients:** Cultura, Make.org, CGT → [All projects](https://polemil.dev/projects)
-- **Side quests:** Drawing characters, crafting jewelry, and writing fantasy grimoires.
+- **Side quests:** Birbs, drawing characters, and writing fantasy grimoires.
 
 🌐 [polemil.dev](https://polemil.dev/)
